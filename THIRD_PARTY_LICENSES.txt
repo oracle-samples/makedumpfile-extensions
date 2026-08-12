@@ -1,0 +1,4 @@
+Project: makedumpfile
+URL: https://github.com/makedumpfile-makedumpfile
+Authors: various
+LICENSE: GPL v2 (as seen in LICENSE.txt)
